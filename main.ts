@@ -24,8 +24,8 @@ Eggs: 3 large, 1T milk, 1/4t salt, pinch pepper. Fill: 30g Gruyere, 1T chives. P
 Variations: A) 40g smoked salmon+1T creme fraiche+dill, no cheese. B) Mushroom-spinach: pre-fry 60g mushrooms+30g spinach till dry in pan; add at 4) with 20g goat cheese.
 Tips: 1) Room-temp eggs, gentle heat: fierce heat turns eggs rubbery. 2) Off heat while wet-looking: carryover finishes it silky. 3) Fillings warm+dry, serve now: wet filling steams+leaks.`;
 
-if (recipe.length < 1 || recipe.length > 1000) {
-  throw new Error(`entry must be 1-1000 characters, got ${recipe.length}`);
+if (recipe.length < 1 || recipe.length > 1000 || !recipe.trim()) {
+  throw new Error(`entry must be 1-1000 characters of real text, got ${recipe.length}`);
 }
 
 mkdirSync(out, { recursive: true });
